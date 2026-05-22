@@ -1,0 +1,251 @@
+/* ==========================================================================
+   ESTILOS GENERALES Y CONTROL RIGUROSO DEL BOX MODEL
+   Paleta: Dark Formal / Corporate Executive (Slate Dark & Slate Gray)
+   ========================================================================== */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0f172a; /* Fondo ultra oscuro formal (Slate 900) */
+    color: #e2e8f0; /* Texto claro de alta legibilidad (Slate 200) */
+    line-height: 1.6;
+    padding: 30px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px 20px;
+    background-color: #1e293b; /* Slate 800 */
+    border: 1px solid #334155; /* Contorno sutil */
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    color: #f8fafc; /* Blanco puro corporativo */
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #94a3b8; /* Gris azulado atenuado */
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Distribución de dos columnas segura para pantallas de escritorio */
+@media (min-width: 850px) {
+    .container {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: separate;
+        border-spacing: 25px 0;
+    }
+    .card {
+        display: table-cell;
+        vertical-align: top;
+    }
+}
+
+/* Tarjetas (Cards) de Estilo Corporativo Oscuro */
+.card {
+    background-color: #1e293b; /* Fondo de contenedor Slate 800 */
+    border: 1px solid #334155; /* Borde refinado Slate 700 */
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+}
+
+.card-header {
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 12px;
+}
+
+.card h2 {
+    color: #f1f5f9;
+    font-size: 1.25rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.badge {
+    float: right;
+    background-color: #334155;
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Tratamiento visual de las Fórmulas Matemáticas */
+.formula {
+    background-color: #0f172a; /* Fondo más oscuro interno */
+    padding: 12px 15px;
+    border-left: 4px solid #38bdf8; /* Acento Cyan Formal */
+    font-family: "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #38bdf8;
+    margin-bottom: 25px;
+    border-radius: 0 4px 4px 0;
+    font-weight: 500;
+}
+
+/* Bloques de Formulario Organizados */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group.flex-1 {
+    display: inline-block;
+    width: 48%;
+}
+.form-group.flex-1:first-child {
+    margin-right: 4%;
+}
+
+.form-row {
+    display: block;
+    width: 100%;
+}
+
+.grupo-inputs {
+    background-color: #151f32; /* Tinte oscuro alternativo interno */
+    border: 1px solid #1e293b;
+    padding: 18px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.grupo-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #94a3b8;
+    font-size: 0.88rem;
+}
+
+/* Entradas de Datos Numéricas */
+input[type="number"] {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #0f172a;
+    border: 1px solid #475569; /* Gris Slate 600 */
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #f8fafc;
+    transition: all 0.2s ease;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    background-color: #1e293b;
+}
+
+/* Botones de Acción de Alta Gama */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #0284c7, #0369a1); /* Azul corporativo */
+    color: #ffffff;
+    border: 1px solid #0284c7;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 10px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #0369a1, #075985);
+    border-color: #0369a1;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #4f46e5, #4338ca); /* Índigo formal */
+    border-color: #4f46e5;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(135deg, #4338ca, #3730a3);
+    border-color: #4338ca;
+}
+
+/* Realce Estético de Contenedores de Respuesta (Consola Científica) */
+.resultado-container {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+.resultado-container h3 {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 0.05em;
+}
+
+.resultado {
+    background-color: #0f172a; /* Fondo ultra oscuro de consola */
+    color: #34d399; /* Verde esmeralda para éxito */
+    border: 1px solid #10b981; 
+    padding: 16px;
+    border-radius: 6px;
+    font-family: "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.02em;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+    word-break: break-all;
+}
+
+/* Control visual del estado de error */
+.resultado.error {
+    color: #f87171; /* Rojo corporativo */
+    border-color: #ef4444;
+    background-color: #1a1013;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #64748b;
+    font-size: 0.8rem;
+    border-top: 1px solid #1e293b;
+}

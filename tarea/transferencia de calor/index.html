@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío: Simuladores Web Interactivos</title>
+    <link rel="stylesheet" href="../transferencia de calor/estilos/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Desafío Técnico: Simuladores Interactivos</h1>
+        <p>Lógica Matemática y Programática Aplicada • Entorno de Alta Precisión</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <div class="card-header">
+                <h2>Ejercicio 1: Simulador de Transferencia de Calor</h2>
+                <span class="badge">Ley de Enfriamiento</span>
+            </div>
+            <p class="formula">Fórmula: T = T<sub>s</sub> + (T<sub>0</sub> - T<sub>s</sub>) · e<sup>-k · t</sup></p>
+            
+            <form id="form-calor" onsubmit="event.preventDefault(); calcularEnfriamiento();">
+                <div class="form-group">
+                    <label for="t0">Temperatura Inicial (T<sub>0</sub>):</label>
+                    <input type="number" id="t0" value="120" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="ts">Temperatura del Entorno (T<sub>s</sub>):</label>
+                    <input type="number" id="ts" value="38" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="k">Constante de Enfriamiento (k):</label>
+                    <input type="number" id="k" value="0.45" step="any" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="t">Tiempo Transcurrido en Horas (t):</label>
+                    <input type="number" id="t" value="3" step="any" min="0" required>
+                </div>
+                
+                <button type="submit" class="btn">Ejecutar Cálculo Térmico</button>
+            </form>
+
+            <div class="resultado-container">
+                <h3>Resultado del Sistema:</h3>
+                <div id="resultado-calor" class="resultado">Esperando parámetros de entrada...</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>Ejercicio 2: Calculador de Combinaciones Complejas</h2>
+                <span class="badge">Caso Sorteo</span>
+            </div>
+            <p class="formula">Fórmula: C(n, r) = n! / [r! · (n - r)!]</p>
+            
+            <form id="form-combinaciones" onsubmit="event.preventDefault(); calcularCombinacionesSorteo();">
+                
+                <div class="grupo-inputs">
+                    <div class="grupo-title">Grupo Independiente 1</div>
+                    <div class="form-row">
+                        <div class="form-group flex-1">
+                            <label for="n1">Elementos Totales (n<sub>1</sub>):</label>
+                            <input type="number" id="n1" value="59" min="0" required>
+                        </div>
+                        <div class="form-group flex-1">
+                            <label for="r1">Seleccionados (r<sub>1</sub>):</label>
+                            <input type="number" id="r1" value="5" min="0" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grupo-inputs">
+                    <div class="grupo-title">Grupo Independiente 2</div>
+                    <div class="form-row">
+                        <div class="form-group flex-1">
+                            <label for="n2">Elementos Totales (n<sub>2</sub>):</label>
+                            <input type="number" id="n2" value="35" min="0" required>
+                        </div>
+                        <div class="form-group flex-1">
+                            <label for="r2">Seleccionados (r<sub>2</sub>):</label>
+                            <input type="number" id="r2" value="1" min="0" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-secondary">Calcular Probabilidades Combinadas</button>
+            </form>
+
+            <div class="resultado-container">
+                <h3>Resultado del Sistema:</h3>
+                <div id="resultado-combinaciones" class="resultado">Esperando parámetros de entrada...</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Plataforma de Simulación Matemática Operacional • Cumplimiento de Requisitos Técnicos Estrictos</p>
+    </footer>
+
+    <script src="../transferencia de calor/js/script.js"></script>
+</body>
+</html>
